@@ -43,10 +43,10 @@ export function Header() {
         </nav>
 
         <div className="hidden items-center gap-2 md:flex">
-          <ButtonLink href="#conta" variant="ghost" size="sm">
+          <ButtonLink href="/onboarding" variant="ghost" size="sm">
             Entrar
           </ButtonLink>
-          <ButtonLink href="#consentimento" size="sm">
+          <ButtonLink href="/onboarding" size="sm">
             Conectar grátis
           </ButtonLink>
         </div>
@@ -79,7 +79,7 @@ export function Header() {
             </li>
           ))}
           <li className="pt-3 pb-2">
-            <ButtonLink href="#consentimento" className="w-full" onClick={() => setOpen(false)}>
+            <ButtonLink href="/onboarding" className="w-full" onClick={() => setOpen(false)}>
               Conectar grátis
             </ButtonLink>
           </li>

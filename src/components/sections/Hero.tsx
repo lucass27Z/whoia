@@ -29,7 +29,7 @@ export function Hero() {
             elas, defina o que cada um pode tocar e revogue tudo com um clique.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-            <ButtonLink href="#consentimento">
+            <ButtonLink href="/onboarding">
               Conectar grátis <Arrow />
             </ButtonLink>
             <ButtonLink href="#conta" variant="secondary">
