@@ -57,7 +57,7 @@ export function Footer() {
       <div className="border-t border-line">
         <div className="container-page flex flex-col gap-2 py-6 text-xs text-ink-soft sm:flex-row sm:justify-between">
           <p>© {new Date().getFullYear()} who.ia.br. Projeto de demonstração.</p>
-          <p className="font-mono">feito por <a link="https://github.com/lucass27Z">Luis Lucas</a></p>
+          <p className="font-mono">feito por <a href="https://github.com/lucass27Z" target="_blank" rel="noopener noreferrer">Luis Lucas</a></p>
         </div>
       </div>
     </footer>
