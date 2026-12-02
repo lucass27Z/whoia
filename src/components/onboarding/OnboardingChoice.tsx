@@ -152,7 +152,7 @@ export function OnboardingChoice() {
           description="Dê ao Claude, ChatGPT, Cursor ou qualquer agente acesso seguro ao Gmail, Agenda, Notion e mais de 1.000 apps."
           preview={<AgentPreview />}
           footnote="2 minutos · você controla cada permissão"
-          href="/#conta"
+          href="/onboarding?step=use-case"
         />
         <OptionCard
           id="opcao-produto"
