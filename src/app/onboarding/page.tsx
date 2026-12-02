@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { OnboardingChoice } from "@/components/onboarding/OnboardingChoice";
+import { UseCaseStep } from "@/components/onboarding/UseCaseStep";
 import Link from "next/link";
 import { Logo } from "@/components/ui/Logo";
 
@@ -8,7 +9,13 @@ export const metadata: Metadata = {
   description: "Escolha como usar o who.ia.br: conectar seu agente de IA às suas ferramentas ou oferecer conexões aos usuários do seu produto.",
 };
 
-export default function OnboardingPage() {
+export default async function OnboardingPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ step?: string | string[] }>;
+}) {
+  const { step } = await searchParams;
+
   return (
     <div className="relative min-h-dvh overflow-hidden">
       <div aria-hidden className="pointer-events-none absolute inset-0 -z-10">
@@ -26,7 +33,7 @@ export default function OnboardingPage() {
       </header>
 
       <main id="conteudo" tabIndex={-1} className="outline-none">
-        <OnboardingChoice />
+        {step === "use-case" ? <UseCaseStep /> : <OnboardingChoice />}
       </main>
     </div>
   );

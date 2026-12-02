@@ -9,7 +9,7 @@ describe("OnboardingChoice", () => {
 
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent("O que você veio fazer?");
     const starts = screen.getAllByRole("link", { name: /Começar/ });
-    expect(starts.map((link) => link.getAttribute("href"))).toEqual(["/#conta", "/#desenvolvedores"]);
+    expect(starts.map((link) => link.getAttribute("href"))).toEqual(["/onboarding?step=use-case", "/#desenvolvedores"]);
   });
 
   it("troca o agente de exemplo", async () => {
